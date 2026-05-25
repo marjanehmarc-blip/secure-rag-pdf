@@ -1,0 +1,258 @@
+DEBUG REPORT - PDF ANONYMIZATION
+================================================================================
+
+Date: 2026-05-24T12:13:30.888725
+Input file: Devis.pdf
+Force OCR: True
+Min text chars before OCR: 50
+Extracted text length: 2321 chars
+Anonymized text length: 2362 chars
+Detections count: 21
+
+PAGE EXTRACTION DETAILS
+--------------------------------------------------------------------------------
+Page 1
+  Method: OCR_TESSERACT
+  Characters extracted: 2321
+  Preview: Date de l'édition : 19/05/2026  Société: 0003462355  Identification Patient/Assuré/Praticien  Patient Nom: GALMARD Prénom: Marc Date de naissance : 13/11/1978 (rang 1)  Assuré N° de contrat santé : 2001762386 Prénom: Marc  Nature de l'assurance maladie : Maladie Nom : GALMARD Date de naissance : 13/
+
+
+DETECTIONS
+--------------------------------------------------------------------------------
+[1] Entity: EMAIL_ADDRESS
+    Score: 1.0
+    Position: start=2004, end=2025
+    Original: droit.acces@itelis.fr
+    Proposed anonymization: <EMAIL_ADDRESS>
+
+[2] Entity: DATE_TIME
+    Score: 0.95
+    Position: start=20, end=30
+    Original: 19/05/2026
+    Proposed anonymization: <DATE_TIME>
+
+[3] Entity: DATE_TIME
+    Score: 0.95
+    Position: start=148, end=158
+    Original: 13/11/1978
+    Proposed anonymization: <DATE_TIME>
+
+[4] Entity: DATE_TIME
+    Score: 0.95
+    Position: start=297, end=307
+    Original: 13/11/1978
+    Proposed anonymization: <DATE_TIME>
+
+[5] Entity: DATE_TIME
+    Score: 0.95
+    Position: start=480, end=490
+    Original: 19/05/2026
+    Proposed anonymization: <DATE_TIME>
+
+[6] Entity: DATE_TIME
+    Score: 0.95
+    Position: start=511, end=521
+    Original: 19/05/2026
+    Proposed anonymization: <DATE_TIME>
+
+[7] Entity: DATE_TIME
+    Score: 0.95
+    Position: start=554, end=564
+    Original: 19/02/2027
+    Proposed anonymization: <DATE_TIME>
+
+[8] Entity: ORGANIZATION
+    Score: 0.85
+    Position: start=32, end=39
+    Original: Société
+    Proposed anonymization: <ORGANIZATION>
+
+[9] Entity: PERSON
+    Score: 0.85
+    Position: start=123, end=145
+    Original: Marc
+Date de naissance
+    Proposed anonymization: <PERSON>
+
+[10] Entity: PERSON
+    Score: 0.85
+    Position: start=169, end=177
+    Original: Assuré N
+    Proposed anonymization: <PERSON>
+
+[11] Entity: PERSON
+    Score: 0.85
+    Position: start=217, end=229
+    Original: Marc
+
+Nature
+    Proposed anonymization: <PERSON>
+
+[12] Entity: ORGANIZATION
+    Score: 0.85
+    Position: start=269, end=276
+    Original: GALMARD
+    Proposed anonymization: <ORGANIZATION>
+
+[13] Entity: LOCATION
+    Score: 0.85
+    Position: start=309, end=314
+    Original: ATTIA
+    Proposed anonymization: <LOCATION>
+
+[14] Entity: ORGANIZATION
+    Score: 0.85
+    Position: start=642, end=652
+    Original: SS LÉRLEUS
+    Proposed anonymization: <ORGANIZATION>
+
+[15] Entity: ORGANIZATION
+    Score: 0.85
+    Position: start=653, end=657
+    Original: LENS
+    Proposed anonymization: <ORGANIZATION>
+
+[16] Entity: LOCATION
+    Score: 0.85
+    Position: start=1046, end=1053
+    Original: TOTAUX|
+    Proposed anonymization: <LOCATION>
+
+[17] Entity: ORGANIZATION
+    Score: 0.85
+    Position: start=1236, end=1252
+    Original: Sécurité Sociale
+    Proposed anonymization: <ORGANIZATION>
+
+[18] Entity: ORGANIZATION
+    Score: 0.85
+    Position: start=1629, end=1633
+    Original: ISEA
+    Proposed anonymization: <ORGANIZATION>
+
+[19] Entity: ORGANIZATION
+    Score: 0.85
+    Position: start=1703, end=1707
+    Original: ISEA
+    Proposed anonymization: <ORGANIZATION>
+
+[20] Entity: ORGANIZATION
+    Score: 0.85
+    Position: start=1987, end=1991
+    Original: ISEA
+    Proposed anonymization: <ORGANIZATION>
+
+[21] Entity: ORGANIZATION
+    Score: 0.85
+    Position: start=2306, end=2310
+    Original: CNIL
+    Proposed anonymization: <ORGANIZATION>
+
+
+EXTRACTED TEXT PREVIEW
+--------------------------------------------------------------------------------
+Date de l'édition : 19/05/2026
+
+Société: 0003462355
+
+Identification Patient/Assuré/Praticien
+
+Patient Nom: GALMARD Prénom: Marc
+Date de naissance : 13/11/1978 (rang 1)
+
+Assuré N° de contrat santé : 2001762386 Prénom: Marc
+
+Nature de l'assurance maladie : Maladie
+Nom : GALMARD
+Date de naissance : 13/11/1978
+
+ATTIA Mickael 40 AVENUE DU MARECHAL DE LATTRE DE TASSIGNY 94230 CACHAN
+
+ACCORD DE PRISE EN CHARGE TIERS PAYANT
+
+Numéro de dossier : 77967540
+Date de création du dossier : 19/05/2026
+Calcul à la date du 19/05/2026
+Cet accord est valable jusqu'au 19/02/2027
+
+Montant Prix Montant Mt à
+Nature de l'acte a, Cotation| dépense en|Unitaire SS LÉRLEUS LENS DAF charge
+€ en €(*) RO+RC en €
+Assainissement parodontal [détartrage-
+surfaçage radiculaire] [DSR] sur 3 sextants| CPA3 350,00 175,00 175,00 175,00
+ou plus
+
+Pose d'une couronne dentaire transitoire
+entente directe limitée »
+Pose d'une couronne dentaire dentoportée
+céramique monolithique autre que zircone | CNZMD 515,00 120,00 72,00 443,00 515,00
+sur deuxièmes prémolaires et molaires
+
+TOTAUX| 926,80 130,00 78,00 668,00 746,00 180,80
+
+** Sous réserve du respect des conditions particulières et générales du contrat d'assurance santé
+
+* Sous réserve de prise en charge par la Sécurité Sociale
+
+Ces informations feront l'objet d'un traitement de gestion et de vérification des demandes de prises en charge, ainsi que de la détection
+de leur non-conformité dont le responsable est votre assureur. Les bases légales de ces traitements sont respectivement l'exécution de
+votre contrat et l'intérêt légitime de votre assureur. Les données lui seront communiquées ainsi qu'à ISEA qui agit en tant que son sous-
+traitant. Elles seront conservées par ISEA pendant la durée nécessaire à la bonne réalisation de la prestation augmentée de la durée de
+prescription légale. Vous bénéficiez d'un droit d'accès et de rectification, d'effacement, de limitation et d'opposition sur les informations
+ci-dessus, que vous pouvez exercer auprès d'ISEA à l'adresse droit.acces@itelis.fr, qui transmettra votre demande à votre assureur. Vous
+pouvez également vous adresser directement à ce dernier. Si vous estimez, après avoir contacté ISEA ou votre assureur, que vos droits
+«Informatique et Libertés» ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL. Page 1/1
+
+
+
+ANONYMIZED TEXT PREVIEW
+--------------------------------------------------------------------------------
+Date de l'édition : <DATE_TIME>
+
+<ORGANIZATION>: 0003462355
+
+Identification Patient/Assuré/Praticien
+
+Patient Nom: GALMARD Prénom: <PERSON> : <DATE_TIME> (rang 1)
+
+<PERSON>° de contrat santé : 2001762386 Prénom: <PERSON> de l'assurance maladie : Maladie
+Nom : <ORGANIZATION>
+Date de naissance : <DATE_TIME>
+
+<LOCATION> Mickael 40 AVENUE DU MARECHAL DE LATTRE DE TASSIGNY 94230 CACHAN
+
+ACCORD DE PRISE EN CHARGE TIERS PAYANT
+
+Numéro de dossier : 77967540
+Date de création du dossier : <DATE_TIME>
+Calcul à la date du <DATE_TIME>
+Cet accord est valable jusqu'au <DATE_TIME>
+
+Montant Prix Montant Mt à
+Nature de l'acte a, Cotation| dépense en|Unitaire <ORGANIZATION> DAF charge
+€ en €(*) RO+RC en €
+Assainissement parodontal [détartrage-
+surfaçage radiculaire] [DSR] sur 3 sextants| CPA3 350,00 175,00 175,00 175,00
+ou plus
+
+Pose d'une couronne dentaire transitoire
+entente directe limitée »
+Pose d'une couronne dentaire dentoportée
+céramique monolithique autre que zircone | CNZMD 515,00 120,00 72,00 443,00 515,00
+sur deuxièmes prémolaires et molaires
+
+<LOCATION> 926,80 130,00 78,00 668,00 746,00 180,80
+
+** Sous réserve du respect des conditions particulières et générales du contrat d'assurance santé
+
+* Sous réserve de prise en charge par la <ORGANIZATION>
+
+Ces informations feront l'objet d'un traitement de gestion et de vérification des demandes de prises en charge, ainsi que de la détection
+de leur non-conformité dont le responsable est votre assureur. Les bases légales de ces traitements sont respectivement l'exécution de
+votre contrat et l'intérêt légitime de votre assureur. Les données lui seront communiquées ainsi qu'à <ORGANIZATION> qui agit en tant que son sous-
+traitant. Elles seront conservées par <ORGANIZATION> pendant la durée nécessaire à la bonne réalisation de la prestation augmentée de la durée de
+prescription légale. Vous bénéficiez d'un droit d'accès et de rectification, d'effacement, de limitation et d'opposition sur les informations
+ci-dessus, que vous pouvez exercer auprès d'<ORGANIZATION> à l'adresse <EMAIL_ADDRESS>, qui transmettra votre demande à votre assureur. Vous
+pouvez également vous adresser directement à ce dernier. Si vous estimez, après avoir contacté ISEA ou votre assureur, que vos droits
+«Informatique et Libertés» ne sont pas respectés, vous pouvez adresser une réclamation à la <ORGANIZATION>. Page 1/1
+
