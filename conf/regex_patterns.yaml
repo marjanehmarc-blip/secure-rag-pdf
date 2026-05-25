@@ -1,0 +1,19 @@
+patterns:
+  - name: "iban_fr"
+    entity: "IBAN_FR"
+    regex: "FR\\d{2}\\s?\\d{4}\\s?\\d{4}\\s?\\d{10}\\s?\\d{2}"
+    score: 0.95
+    context:
+      - iban
+      - rib
+      - compte
+      - banque
+
+  - name: "phone_fr"
+    entity: "PHONE_FR"
+    regex: "(\\+33|0)[1-9](\\s?\\d{2}){4}"
+    score: 0.9
+    context:
+      - téléphone
+      - portable
+      - mobile

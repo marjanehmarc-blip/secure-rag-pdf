@@ -14,3 +14,7 @@ pytesseract
 Pillow
 
 reportlab
+
+gliner
+faker
+pyyaml

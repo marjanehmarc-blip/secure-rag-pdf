@@ -1,0 +1,10 @@
+enabled: true
+model_name: "urchade/gliner_small-v2.1"
+
+threshold: 0.65
+
+labels:
+  PERSON: "personne"
+  ORGANIZATION: "organisation"
+  LOCATION: "lieu"
+  ADDRESS: "adresse postale"

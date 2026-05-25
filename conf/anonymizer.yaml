@@ -1,0 +1,29 @@
+score_threshold: 0.85
+
+enabled_engines:
+  presidio: true
+  gliner: true
+
+output:
+  mode: "redact_pdf_text"
+  fallback_rebuild_pdf: true
+
+faker:
+  enabled: false
+  locale: "fr_FR"
+
+disabled_presidio_entities:
+  - DATE_TIME
+  - NRP
+  - LOCATION
+
+enabled_presidio_entities:
+  - EMAIL_ADDRESS
+  - PHONE_NUMBER
+  - IBAN_CODE
+  - PERSON
+  - ORGANIZATION
+  - IP_ADDRESS
+  - URL
+  - IBAN_FR
+  - PHONE_FR
