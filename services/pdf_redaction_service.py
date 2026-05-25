@@ -1,14 +1,17 @@
 import fitz
 
 
-def redact_pdf_text(input_pdf: str, output_pdf: str, detected_values: list):
+def redact_pdf_text(input_pdf: str, output_pdf: str, detected_values: list[str]):
     doc = fitz.open(input_pdf)
 
-    for page in doc:
-        for value in detected_values:
-            if not value.strip():
-                continue
+    unique_values = sorted(
+        set(v.strip() for v in detected_values if v and v.strip()),
+        key=len,
+        reverse=True
+    )
 
+    for page in doc:
+        for value in unique_values:
             areas = page.search_for(value)
 
             for rect in areas:
@@ -20,5 +23,5 @@ def redact_pdf_text(input_pdf: str, output_pdf: str, detected_values: list):
 
         page.apply_redactions()
 
-    doc.save(output_pdf)
+    doc.save(output_pdf, garbage=4, deflate=True)
     doc.close()

@@ -8,3 +8,4 @@ venv/
 output/
 *.pdf
 .DS_Store
+debug_report.txt

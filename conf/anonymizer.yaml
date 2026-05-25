@@ -1,29 +1,24 @@
-score_threshold: 0.85
-
-enabled_engines:
-  presidio: true
-  gliner: true
-
-output:
-  mode: "redact_pdf_text"
-  fallback_rebuild_pdf: true
+score_threshold: 0.90
 
 faker:
-  enabled: false
+  enabled: true
   locale: "fr_FR"
 
-disabled_presidio_entities:
-  - DATE_TIME
-  - NRP
-  - LOCATION
+pdf_output:
+  preserve_layout_for_text_pdf: true
+  fallback_rebuild_pdf_for_ocr: true
 
-enabled_presidio_entities:
+ocr:
+  min_text_chars: 50
+
+enabled_entities:
+  - PERSON_FR
   - EMAIL_ADDRESS
-  - PHONE_NUMBER
-  - IBAN_CODE
-  - PERSON
-  - ORGANIZATION
-  - IP_ADDRESS
-  - URL
-  - IBAN_FR
   - PHONE_FR
+  - IBAN_FR
+  - BIRTH_DATE_FR
+  - ADDRESS_FR
+  - CONTRACT_NUMBER
+  - DOSSIER_NUMBER
+  - FACTURE_NUMBER
+  - POSTAL_CODE_CITY

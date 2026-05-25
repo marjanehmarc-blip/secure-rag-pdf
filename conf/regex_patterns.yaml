@@ -1,19 +1,70 @@
 patterns:
-  - name: "iban_fr"
-    entity: "IBAN_FR"
-    regex: "FR\\d{2}\\s?\\d{4}\\s?\\d{4}\\s?\\d{10}\\s?\\d{2}"
+  - name: "civilite_nom_prenom"
+    entity: "PERSON_FR"
+    regex: "(Monsieur|Madame|M\\.|Mme)\\s+[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇ' -]{2,}\\s+[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇ][a-zéèàùâêîôûäëïöüç' -]+"
+    score: 0.99
+
+  - name: "patient_nom_prenom"
+    entity: "PERSON_FR"
+    regex: "Patient\\s+Nom\\s*:\\s*[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇ' -]{2,}\\s+Prénom\\s*:\\s*[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇ][a-zéèàùâêîôûäëïöüç' -]+"
+    score: 0.99
+
+  - name: "nom_prenom_labels"
+    entity: "PERSON_FR"
+    regex: "Nom\\s*:\\s*[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇ' -]{2,}\\s+Prénom\\s*:\\s*[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇ][a-zéèàùâêîôûäëïöüç' -]+"
+    score: 0.99
+
+  - name: "prenom_label"
+    entity: "PERSON_FR"
+    regex: "Prénom\\s*:\\s*[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇ][a-zéèàùâêîôûäëïöüç' -]+"
     score: 0.95
-    context:
-      - iban
-      - rib
-      - compte
-      - banque
+
+  - name: "nom_label"
+    entity: "PERSON_FR"
+    regex: "Nom\\s*:\\s*[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇ' -]{2,}"
+    score: 0.95
+
+  - name: "email"
+    entity: "EMAIL_ADDRESS"
+    regex: "[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\\.[a-zA-Z0-9-.]+"
+    score: 0.99
 
   - name: "phone_fr"
     entity: "PHONE_FR"
-    regex: "(\\+33|0)[1-9](\\s?\\d{2}){4}"
-    score: 0.9
-    context:
-      - téléphone
-      - portable
-      - mobile
+    regex: "(\\+33\\s?|0)[1-9](\\s?\\d{2}){4}"
+    score: 0.98
+
+  - name: "iban_fr"
+    entity: "IBAN_FR"
+    regex: "FR\\d{2}\\s?\\d{4}\\s?\\d{4}\\s?\\d{10}\\s?\\d{2}"
+    score: 0.99
+
+  - name: "birth_date_context"
+    entity: "BIRTH_DATE_FR"
+    regex: "Date\\s+de\\s+naissance\\s*:\\s*\\d{2}/\\d{2}/\\d{4}"
+    score: 0.98
+
+  - name: "address_fr"
+    entity: "ADDRESS_FR"
+    regex: "\\d{1,4}\\s+(Rue|RUE|Avenue|AVENUE|Boulevard|BOULEVARD|Impasse|IMPASSE|Allée|ALLEE|Chemin|CHEMIN|Place|PLACE)\\s+[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇa-z0-9' -]+\\s+\\d{5}\\s+[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇ' -]+"
+    score: 0.97
+
+  - name: "postal_code_city"
+    entity: "POSTAL_CODE_CITY"
+    regex: "\\b\\d{5}\\s+[A-ZÉÈÀÙÂÊÎÔÛÄËÏÖÜÇ' -]{2,}\\b"
+    score: 0.90
+
+  - name: "contract_number"
+    entity: "CONTRACT_NUMBER"
+    regex: "(N°|Numéro|No)\\s*(de\\s*)?contrat\\s*:?\\s*[A-Z0-9-]{4,}"
+    score: 0.97
+
+  - name: "dossier_number"
+    entity: "DOSSIER_NUMBER"
+    regex: "(N°|Numéro|No)\\s*(de\\s*)?dossier\\s*:?\\s*[A-Z0-9-]{4,}"
+    score: 0.97
+
+  - name: "facture_number"
+    entity: "FACTURE_NUMBER"
+    regex: "Facture\\s*n°\\s*[A-Z0-9-]{4,}"
+    score: 0.97

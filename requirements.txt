@@ -1,20 +1,10 @@
-presidio-analyzer
-presidio-anonymizer
-
-spacy
-
 fastapi
 uvicorn
 python-multipart
 
 pymupdf
-pdfplumber
-
 pytesseract
 Pillow
-
 reportlab
-
-gliner
-faker
 pyyaml
+faker

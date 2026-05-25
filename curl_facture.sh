@@ -1,6 +1,6 @@
 #!/bin/bash
 #
 curl -X POST \
-  -F "file=@Devis.pdf" \
+  -F "file=@Facture.pdf" \
   http://localhost:8000/anonymize_pdf \
-  --output anonymized.zip
+  --output anonymized_facture.zip
